@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-26",
-  "source": "https://nationalbank.kz/rss/get_rates.cfm?fdate=26.12.2026",
-  "fetchedAt": "2026-12-25T20:52:14.773Z",
+  "date": "2026-12-27",
+  "source": "https://nationalbank.kz/rss/get_rates.cfm?fdate=27.12.2026",
+  "fetchedAt": "2026-12-26T19:42:23.769Z",
   "rates": {
     "AUD": 297.92,
     "AZN": 269.46,
